@@ -87,4 +87,4 @@ El atributo **SeRealizo** permite notificar si ya el FVA tramitó la solicitud o
 
 ## Ejemplo en Django
 
-¿Todavía no está claro?  vea el [[ejemplo en python de comunicación|ejemplo-comunicacion-en-python]] 
+¿Todavía no está claro?  vea el [[Ejemplo en python de comunicación|Ejemplo-comunicación-en-Python]] 
