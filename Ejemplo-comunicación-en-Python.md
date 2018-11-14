@@ -19,6 +19,7 @@ def autenticar(request):
             'IdDeLaSolicitud': 2,
             'DebeMostrarElError': False,
             'DescripcionDelError': '',
+            'ResumenDelDocumento': 'esto es texto para el usuario'
 
         })
 
@@ -35,7 +36,7 @@ def firmar(request):
             'IdDeLaSolicitud': 2,
             'DebeMostrarElError': False,
             'DescripcionDelError': '',
-
+            'ResumenDelDocumento': 'esto es texto para el usuario'
         })
 
     return render(request, 'firmar.html')
