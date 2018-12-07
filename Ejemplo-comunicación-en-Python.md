@@ -44,6 +44,8 @@ def firmar(request):
 def consulte_firma(request):
     x = random.randint(0, 5)
     callback = request.GET.get('callback')
+    nd = request.GET.get('_')
+    iddetransaccion = request.GET.get('idDeLaSolucitud')
     if x < 4:
         return HttpResponse(
             "%s(%s)" % (
